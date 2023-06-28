@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-Unless we fix it at the app level instead of Traefik or Nginx, but I think that would be unreasonable.
+I have found the place where the Unencoded characters exception is thrown at the app level. I'm also researching a separate fix for this application specifically on Traefik. However, even if we can configure it on Traefik, I still lack a way to verify it.
