@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-I have applied a patch for the "Unencoded characters" issue on Traefik, but I don't have a way to verify if it has taken effect.
+The reason I cannot verify it is that my interception method comes after the WAF, and the WAF intercepts it before me.
