@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-This is accessing the app directly.
+But based on my tracing, the first entry point is HK.
