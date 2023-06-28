@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-This URL doesn't access the application, the one above it does.
+It seems that accessing Traefik directly is also blocked by the WAF.
