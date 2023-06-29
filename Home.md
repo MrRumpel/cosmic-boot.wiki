@@ -1,3 +1,4 @@
 Welcome to the cosmic-boot wiki!
 
-I tried modifying directly through the pod's terminal this morning, but it clearly failed.
+It has been deployed to UAT, and the testing was successful.
+Next, I will continue researching how to fix the slow HTTP issue.
