@@ -1,4 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-It has been deployed to UAT, and the testing was successful.
-Next, I will continue researching how to fix the slow HTTP issue.
+Alright, I will do my best to deploy a fixed version that includes the slow HTTP fix as soon as possible, even if I am unable to test whether the slow HTTP issue has been successfully resolved by the end of today.
