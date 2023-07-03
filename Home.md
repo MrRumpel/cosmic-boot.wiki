@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-I have deployed a version that fixes the slow HTTP issue to UAT.
+Later, I shall venture forth to engage in discourse with the deployment team.
