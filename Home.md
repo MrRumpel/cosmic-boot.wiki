@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-My VS Code has disappeared within Citrix, and I am unable to run the downloaded ZIP version. Who should I contact to fix this issue?
+Currently, according to the official Bootstrap documentation, there are 57 breaking changes from v4 to v5. I will search and verify if each feature is applied in the HK website.
