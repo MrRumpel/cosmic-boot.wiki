@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-I have a laptop that I need your assistance in pickup and starting up.
+Do I need to make notes in OneNote for the non-breaking parts that have been checked? By the way, I searched in reverse order, starting from the bottom.
