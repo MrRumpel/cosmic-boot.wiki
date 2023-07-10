@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-I have synchronized the updates to OneNote. Currently, I have only found one breaking change related to the gutter.
+There is progress. It has been confirmed that there is a breaking change, and code modifications are needed. I have updated the details in OneNote. Next, I plan to make the fixes and perform a comparison. Currently, I am in the KT session for the website.
