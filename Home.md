@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-There seems to be an issue. Who should I approach for resolution?
+I have synchronized the updates to OneNote. Currently, I have only found one breaking change related to the gutter.
