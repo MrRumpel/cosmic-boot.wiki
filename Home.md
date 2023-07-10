@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-Who should I approach to request these permissions?
+I haven't modified all the code; I just selected a typical example of media-breakpoint-down.
