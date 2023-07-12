@@ -1,1 +1,1 @@
-I provided Alex with two IDs, and Alex returned two Excel files to me. Do I need to merge these two files before sending the email?
+Please assist in granting authorization as soon as possible. Thank you.
