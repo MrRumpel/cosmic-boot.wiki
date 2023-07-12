@@ -1,3 +1,1 @@
-Welcome to the cosmic-boot wiki!
-
-I have only fixed hk1, and now we also need to fix hk2.
+I provided Alex with two IDs, and Alex returned two Excel files to me. Do I need to merge these two files before sending the email?
