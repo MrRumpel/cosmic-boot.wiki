@@ -1,3 +1,3 @@
 Welcome to the cosmic-boot wiki!
 
-After investigating, I found that the issue should be occurring in react-kit.
+I have only fixed hk1, and now we also need to fix hk2.
