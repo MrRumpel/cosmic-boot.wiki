@@ -1,1 +1,2 @@
-We are new members of the SnM support team and require permissions for our work. If there is any information we need to provide, please let us know.
+
+So should I send two separate Excel files instead of merging them into one?
