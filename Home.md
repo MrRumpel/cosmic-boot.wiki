@@ -1,1 +1,1 @@
-Please assist in granting authorization as soon as possible. Thank you.
+We are new members of the SnM support team and require permissions for our work. If there is any information we need to provide, please let us know.
