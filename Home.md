@@ -1,2 +1,1 @@
-
-So should I send two separate Excel files instead of merging them into one?
+Yesterday, I did the HSBC resubmission. I would like to thank Alex for their support and assistance.
