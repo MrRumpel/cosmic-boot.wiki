@@ -1,2 +1,2 @@
-From the significant increase in log volume, I speculate that the issue occurred around 9:30 PM and ended at 10:05 PM.
-I will reach out to Lalit to seek guidance on how to obtain more detailed information.
+Where can I find the database schema to reference?
+I believe the requirement is to search and export all policies after March 1st, is that correct?
