@@ -1,2 +1,1 @@
-Where can I find the database schema to reference?
-I believe the requirement is to search and export all policies after March 1st, is that correct?
+DBB team said the data for the ID is not available, what should I do?
