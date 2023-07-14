@@ -1,1 +1,1 @@
-Do we need to change the status of the incident?
+I would like to know when should we modify the status of the incident, such as after providing materials to the customer or after customer confirmation.
