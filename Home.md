@@ -1,2 +1,1 @@
-
-The changes to the react-kit code have been submitted, and the modifications have also been documented in OneNote.
+I had the final handover of the vulnerability fixes with Kim and Johnson yesterday.
