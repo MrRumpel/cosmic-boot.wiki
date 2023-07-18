@@ -1,2 +1,1 @@
-Can we confirm the font used in the original visual design draft of SPPBC?
-There are still some questions that need to be clarified, such as the font used in the original visual design draft and the font that should be displayed correctly. Once we figure this out, we will proceed with the fix.
+Regarding SPPBC, users have reported that the font for the Chinese characters on the homepage has changed. What was the font used in the original visual design, and what should be the correct font for display?
