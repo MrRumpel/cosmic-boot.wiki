@@ -2,3 +2,6 @@
 Can you help open DevTools and check if the fonts are being downloaded?
 For Windows environment, press F12 to open DevTools.
 Path: DevTools -> Network -> Font.
+
+
+I previously mentioned that it might be related to the network because I noticed that when the error occurred, the fonts were not being downloaded. However, external network access was able to load the fonts correctly.
