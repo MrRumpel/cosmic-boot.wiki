@@ -1,1 +1,1 @@
-Can you try sending the payload using Postman? I tried it myself, and it also failed.
+Since yesterday, the resubmission has been consistently showing errors. In the batch file, some parts can execute successfully, while others cannot. When I tried calling it using Postman, it also failed with a 500 response.
