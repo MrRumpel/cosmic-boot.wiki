@@ -1,1 +1,1 @@
-According to the latest investigation results, it is not related to the network or Chrome version. Instead, it is related to whether the font MingLiU is installed on the computer.
+I checked the source code and found that the font MingLiU is prioritized for display. Only if this font does not exist, other fallback fonts will be displayed.
