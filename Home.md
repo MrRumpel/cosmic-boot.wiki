@@ -1,1 +1,1 @@
-Can we confirm the font used in the original visual design draft?
+Can we confirm the font used in the original visual design draft of SPPBC?
