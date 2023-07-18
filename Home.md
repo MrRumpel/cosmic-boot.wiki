@@ -1,1 +1,1 @@
-I checked the source code and found that the font MingLiU is prioritized for display. Only if this font does not exist, other fallback fonts will be displayed.
+Can we confirm the font used in the original visual design draft?
