@@ -1,3 +1,1 @@
-Regarding INC1801, since it requires code fix, what should we do now?
-
-Do we need to update anything in Silva?
+We need to modify the code and then deploy it to UAT. What's the process for moving to Pre-Production? What's the process for moving to Production? How about testing?
