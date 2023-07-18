@@ -1,1 +1,1 @@
-I can execute the statement through "find," but exporting fails.
+The error still persists today.
