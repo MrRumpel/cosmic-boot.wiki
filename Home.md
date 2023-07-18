@@ -1,1 +1,1 @@
-Since yesterday, the resubmission has been consistently showing errors. In the batch file, some parts can execute successfully, while others cannot. When I tried calling it using Postman, it also failed with a 500 response.
+According to the latest investigation results, it is not related to the network or Chrome version. Instead, it is related to whether the font MingLiU is installed on the computer.
