@@ -1,1 +1,1 @@
-Regarding SPPBC, users have reported that the font for the Chinese characters on the homepage has changed. What was the font used in the original visual design, and what should be the correct font for display?
+Regarding INC1801, since it requires code fix, what should we do now?
