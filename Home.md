@@ -1,1 +1,1 @@
-After discussing with Tommy yesterday, I have confirmed that the intended font is "SimHei," while the current incorrect font is "SimSun." Based on my local debugging results, I have already submitted the fix code to a new branch. Next, I will seek assistance from the Scrum team to deploy it to UAT for testing.
+How to deploy SPPBC to UAT? Is there a need to obtain permission? I will handle the separate deployment of swp-public-web-next. How should SWP-Web-React-Kit be deployed?
