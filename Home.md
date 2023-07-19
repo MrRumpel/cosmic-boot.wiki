@@ -1,2 +1,1 @@
-I want to know why this issue was marked as resolved and then a RITM was generated. What happened in between?
-Also, do we need to track this RITM in Excel?
+After discussing with Tommy yesterday, I have confirmed that the intended font is "SimHei," while the current incorrect font is "SimSun." Based on my local debugging results, I have already submitted the fix code to a new branch. Next, I will seek assistance from the Scrum team to deploy it to UAT for testing.
