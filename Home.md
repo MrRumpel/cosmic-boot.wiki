@@ -1,1 +1,1 @@
-Could you share the incident filtering criteria?
+After the fix is deployed to UAT and waiting for customer confirmation, we will need to release it to production. During this period, do we need to modify the incident's status?
