@@ -1,1 +1,1 @@
-What should I do about this incident?
+How do we typically handle incidents of this type? What happens when it occurs? What actions need to be taken?
