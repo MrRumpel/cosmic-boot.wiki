@@ -1,1 +1,1 @@
-Can you forward me the relevant email? I have already exported and formatted the data. Since this incident has now been converted into an RITM, what should be my next steps?
+Do we need to filter out data without a policy number?
