@@ -1,1 +1,1 @@
-Please assist in confirming if the issue has been fixed and whether there are any other areas affected. This is the UAT environment.
+Could you share the incident filtering criteria?
