@@ -1,1 +1,1 @@
-What should be the status during the waiting period for deployment to production?
+What happened? He didn't approve before, so why is he approving now?
