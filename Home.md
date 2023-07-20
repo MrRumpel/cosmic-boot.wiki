@@ -1,1 +1,1 @@
-Please find the list of impacts in the attached file.
+I can confirm again. Please wait a moment.
