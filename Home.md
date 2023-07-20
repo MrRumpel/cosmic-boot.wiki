@@ -1,1 +1,1 @@
-I have too many things that I don't understand.
+What should I do about this incident?
