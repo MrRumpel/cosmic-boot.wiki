@@ -1,1 +1,1 @@
-Do we need to filter out data without a policy number?
+Please find the list of impacts in the attached file.
