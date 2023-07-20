@@ -1,1 +1,2 @@
-How do we typically handle incidents of this type? What happens when it occurs? What actions need to be taken?
+Due to the previous issue with PESA MQ, I couldn't submit successfully, and I had been waiting for the service to recover. 
+Today, I have already completed it.
