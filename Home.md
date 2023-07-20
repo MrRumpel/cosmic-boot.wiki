@@ -1,5 +1,1 @@
-
-I have already completed the attachment. Do we need to manually close the resolved ticket?
-
-
-
+Please assist in confirming if the issue has been fixed and whether there are any other areas affected. This is the UAT environment.
