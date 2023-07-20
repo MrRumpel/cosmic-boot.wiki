@@ -1,1 +1,1 @@
-What happened? He didn't approve before, so why is he approving now?
+I have too many things that I don't understand.
