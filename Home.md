@@ -1,1 +1,1 @@
-Regarding the matter of reaching out to people, can the two of you spare some time to help me organize a list of the usual contacts we need to reach out to?
+Regarding the issue of MasterCard payments failing in the production environment while Visa payments are successful, can you provide any information on this? Or should I contact someone specific? Thank you.
