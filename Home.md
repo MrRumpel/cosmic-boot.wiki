@@ -1,3 +1,1 @@
-Now the business asks me to contact Paydollar. Whom should I contact?
-
-Should the status of this ticket be modified? Should I add some additional information to it?
+Speaking of the matter of reaching out to people, can the two of you spare some time to help me organize a list of the usual contacts we need to reach out to?
