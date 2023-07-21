@@ -1,1 +1,3 @@
-Regarding the payment fail issue, payments are failing in the PP environment, while they are successful in the UAT environment. I have obtained relevant information as shown in the image. In the production environment, successful redirection to Paydollar occurs. We need to contact the Paydollar team to obtain more information.
+Now the business asks me to contact Paydollar. Whom should I contact?
+
+Should the status of this ticket be modified? Should I add some additional information to it?
