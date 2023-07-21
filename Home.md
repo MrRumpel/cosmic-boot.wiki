@@ -1,1 +1,1 @@
-I didn't find much useful information from querying Kibana. I suspect that the PP environment might have a similar API configuration issue as the previous UAT. As for the production environment, it could be a problem on the Paydollar side. I'm not certain.
+Should we communicate with the business through email or directly chat with them on Teams?
