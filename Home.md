@@ -1,1 +1,1 @@
-Should we communicate with the business through email or directly chat with them on Teams?
+Regarding the payment fail issue, payments are failing in the PP environment, while they are successful in the UAT environment. I have obtained relevant information as shown in the image. In the production environment, successful redirection to Paydollar occurs. We need to contact the Paydollar team to obtain more information.
