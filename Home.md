@@ -1,1 +1,1 @@
-Regarding the payment fail issue, the business feedback indicates that in the PP environment, both MasterCard and Visa payments are failing. However, in the UAT environment, both payments are successful. In the production environment, only Visa payments can be successfully processed.
+I didn't find much useful information from querying Kibana. I suspect that the PP environment might have a similar API configuration issue as the previous UAT. As for the production environment, it could be a problem on the Paydollar side. I'm not certain.
