@@ -1,1 +1,1 @@
-If it's on our side, what actions should we take?
+Please give me some time to think independently. I will need about 10 minutes.
