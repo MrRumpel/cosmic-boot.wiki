@@ -1,1 +1,1 @@
-Please give me some time to think independently. I will need about 10 minutes.
+I can't find MO-TR in Kibana. Any ideas on how to locate it?
