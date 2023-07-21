@@ -1,1 +1,1 @@
-Is it similar to this one or related in any way?
+Regarding the payment fail issue, the business feedback indicates that in the PP environment, both MasterCard and Visa payments are failing. However, in the UAT environment, both payments are successful. In the production environment, only Visa payments can be successfully processed.
