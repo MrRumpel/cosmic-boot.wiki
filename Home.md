@@ -1,1 +1,1 @@
-I apologize for the misunderstanding. I will review my query statement again and find the data that meets the expected criteria.
+If it's on our side, what actions should we take?
