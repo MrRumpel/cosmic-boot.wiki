@@ -1,1 +1,1 @@
-Speaking of the matter of reaching out to people, can the two of you spare some time to help me organize a list of the usual contacts we need to reach out to?
+Regarding the matter of reaching out to people, can the two of you spare some time to help me organize a list of the usual contacts we need to reach out to?
