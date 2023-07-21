@@ -1,1 +1,1 @@
-Do we need to have Enock raise a new incident?
+I apologize for the misunderstanding. I will review my query statement again and find the data that meets the expected criteria.
