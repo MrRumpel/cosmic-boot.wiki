@@ -1,1 +1,1 @@
-I can't find MO-TR in Kibana. Any ideas on how to locate it?
+Is it similar to this one or related in any way?
