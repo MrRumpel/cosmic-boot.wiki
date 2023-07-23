@@ -1,1 +1,1 @@
-Regarding the issue of MasterCard payments failing in the production environment while Visa payments are successful, can you provide any information on this? Or should I contact someone specific? Thank you.
+In order to investigate the issue of MasterCard payments failing in the production environment, could you please provide the order number?
