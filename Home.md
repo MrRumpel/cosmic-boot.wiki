@@ -1,1 +1,1 @@
-In order to investigate the issue of MasterCard payments failing in the production environment, could you please provide the order number?
+Waiting for the user to provide the order number.
