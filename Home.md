@@ -1,1 +1,1 @@
-I think it would be more reliable if both the frontend and backend check for this empty string.
+After identifying the root cause and needing to modify the code, what should I change the status of the incident to?
