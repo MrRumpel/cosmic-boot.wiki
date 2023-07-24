@@ -1,1 +1,1 @@
-I received an incident feedback stating that the chart is missing. Can you provide some further evidence for me to respond?
+Alex provided evidence. How should I modify the status of this incident?
