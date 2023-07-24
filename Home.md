@@ -1,2 +1,1 @@
-
-If you have time, please help me handle this. Thank you.
+Alex provided evidence of the chart removal, based on a request from the business. Please find the confirmation email in the attachment.
