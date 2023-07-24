@@ -1,1 +1,1 @@
-Regarding the issue with INC18, do we have test accounts for agents to use for testing?
+Found the root cause. Someone removed this chart three months ago.
