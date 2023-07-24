@@ -1,1 +1,1 @@
-Found the root cause. Someone removed this chart three months ago.
+I received an incident feedback stating that the chart is missing. Can you provide some further evidence for me to respond?
