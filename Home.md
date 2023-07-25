@@ -1,2 +1,2 @@
-I have already discussed with Marc and identified the areas that need modification. So, I am not sure who should be responsible for making the changes.
-So, should we be the ones to perform the code modification, deploy, and conduct testing?
+
+Is this INC something that I need to handle?
