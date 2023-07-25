@@ -1,2 +1,1 @@
-
-Regarding this INC, should we make the code changes ourselves, or should Marc do it?
+I have already discussed with Marc and identified the areas that need modification. So, I am not sure who should be responsible for making the changes.
