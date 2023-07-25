@@ -1,1 +1,2 @@
-SharePoint and Silva are both not accessible for me. Can you open them?
+
+Regarding this INC, should we make the code changes ourselves, or should Marc do it?
