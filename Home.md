@@ -1,2 +1,1 @@
-
-Is this INC something that I need to handle?
+I suspect that this incident requires a process similar to data patching. First, we need to search for the data, then back up the JSON, and then modify the policy expiration date. However, there's no need to send emails.
