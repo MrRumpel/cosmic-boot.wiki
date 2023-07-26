@@ -1,1 +1,1 @@
-Received confirmation from the business, closing the issue.
+The HKT data is empty. I confirmed from the email that this record was rejected, and Paydollar also has no data for it.
