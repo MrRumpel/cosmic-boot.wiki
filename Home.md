@@ -1,1 +1,1 @@
-Regarding the INC and the issue of MasterCard payments failing in the production environment, is there any further update? Lalit mentioned earlier that we are waiting for your signal.
+Received confirmation from the business, closing the issue.
