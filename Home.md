@@ -1,1 +1,1 @@
-The HKT data is empty. I confirmed from the email that this record was rejected, and Paydollar also has no data for it.
+Sorry, I forgot to reply. At 3:32 PM, the result was green, and I was in the middle of connecting with Lalit.
