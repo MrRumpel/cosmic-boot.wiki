@@ -1,1 +1,1 @@
-Sorry, I forgot to reply. At 3:32 PM, the result was green, and I was in the middle of connecting with Lalit.
+Raymond, would it be possible to have a voice call to discuss?
